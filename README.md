@@ -1,3 +1,9 @@
+# ZenX 9.8.4
+
+Internal notes use the same full-width layout across themes, including saved presets. Light and dark modes keep their own note colors.
+
+[Download ZenX 9.8.4](ZenX-9.8.4.zip?raw=true)
+
 # ZenX 9.8.3
 
 Each Zendesk ticket tab has an elapsed timer that resets on a public agent or customer reply. Turn it on or off under **ZenX → Dashboard → Features → Ticket tab elapsed timer**. Chat bubbles show their regular timestamps, and Azure Courtyard highlights the full internal-note row.

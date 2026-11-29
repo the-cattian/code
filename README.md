@@ -1,3 +1,9 @@
+# ZenX 9.8.3
+
+Each Zendesk ticket tab has an elapsed timer that resets on a public agent or customer reply. Turn it on or off under **ZenX → Dashboard → Features → Ticket tab elapsed timer**. Chat bubbles show their regular timestamps, and Azure Courtyard highlights the full internal-note row.
+
+[Download ZenX 9.8.3](ZenX-9.8.3.zip?raw=true)
+
 # ZenX 9.8.2
 
 [Download ZenX 9.8.2](ZenX-9.8.2.zip?raw=true). Live message ages use the ISO send timestamp on Zendesk’s relative-time element, so the tooltip’s display timezone does not affect elapsed seconds.
